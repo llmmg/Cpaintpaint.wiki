@@ -38,6 +38,7 @@ Afin d’étoffer le langage, certaines formes de base peuvent être créee en u
 ## Secondaire
 * Antialiasing
 * Texte
+
 ## Contraintes
 * Python et PLY
 * Construction d’un arbre syntaxique 
