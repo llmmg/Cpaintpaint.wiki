@@ -12,7 +12,7 @@ Le projet est de créer un langage qui permet de dessiner avec du code. Ce code 
 Le compilateur transforme le code CPaintPaint en directives Python/OpenCV. Le code .py généré est ensuite interprétable en python et génère l’image correspondante.
   
 
-
+![compil](https://cloud.githubusercontent.com/assets/14907327/20664720/c10803ac-b55c-11e6-9248-33a0fb5f165a.png)
 
 Pour dessiner, il aura deux commande de base, la commande “PosPainter(int PosX, int PoxY)” qui placera l’outil de dessin à une position sur le périphérique de dessin et la commande “PrintPixel(int R, int G, int B)” qui coloriera un pixel.
 
